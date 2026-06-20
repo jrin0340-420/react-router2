@@ -39,7 +39,7 @@
     }
   },
   "dependencies": {
-    "minimatch": "^9.0.0"
+    "minimatch": "^9.0.7"
   },
   "devDependencies": {
     "@react-router/dev": "workspace:*",
